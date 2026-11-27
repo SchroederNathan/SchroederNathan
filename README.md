@@ -1,5 +1,5 @@
 ## Hey 👋
-I'm a Developer Success Engineer @ Expo building cool stuff everyday!
+I'm a Developer Success Engineer @ Expo! I build cool stuff :)
 
 ## 🔗 Links
 - 🌐 Portfolio: [nathanschroeder.dev](https://nathanschroeder.dev)
