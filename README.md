@@ -1,5 +1,5 @@
 ## Hey 👋
-I'm a React Native Dev big into UI/UX design! Check out my work!
+I'm a Developer Success Engineer @ Expo building cool stuff everyday!
 
 ## 🔗 Links
 - 🌐 Portfolio: [nathanschroeder.dev](https://nathanschroeder.dev)
